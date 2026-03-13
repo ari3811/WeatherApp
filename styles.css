@@ -1,0 +1,91 @@
+
+body{
+margin: 0;
+  background: #d8eaf5;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Inter", sans-serif;
+}
+.card {
+  width: 900px;
+  height: 500px;
+  background: rgba(244, 244, 244, 0.8);
+  display:flex;
+  position: relative;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.greeting h1{
+    margin-left: 63px;
+    margin-bottom: 8px;
+    font-size: 52px; 
+    
+}
+.location h2{
+    margin-left: 80px;
+    margin-top: 0;
+    margin-bottom: 5px;
+    font-weight:150;
+    font-size: 33px;
+}
+.dateTime{
+    margin-left: 17px;
+    margin-top: 0;
+    font-weight: lighter;
+    margin-bottom: 0%;
+    font-size: 15px;
+}
+.weatherInfo{
+    margin-bottom: 50px;
+    margin-left: 80px;
+    margin-top: 0px;
+    font-size: 15px;
+}
+#day{
+    font-weight:220;
+}
+#speeds{
+    color: #005DC7;
+}
+#humidity{
+    color: #005DC7;
+}
+.description{
+    margin-top: 150px;
+    font-size: 25px;
+    margin-bottom: 0px;
+    margin-left: 0px;
+}
+.personal{    
+    position: absolute;
+    bottom: 20px;
+    left:50%;
+    transform: translateX(-50%);
+    font-size: 15px;
+   
+}
+.left{
+    width:50%
+}
+.right{
+    width:50%   
+
+}
+.searchEngine{
+    display: flex;
+    margin-top:55px;
+    margin-left: 150px;
+    gap:1px;
+}
+.searchEngine input{
+    padding:5px;
+    
+}
+.temperatureDisplay{
+    display: flex;
+    margin-top: 110px;
+    margin-left: 150px;
+    gap: 10px;
+    font-size:80px;
+}
