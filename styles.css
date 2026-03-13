@@ -30,7 +30,7 @@ margin: 0;
     font-size: 33px;
 }
 .dateTime{
-    margin-left: 17px;
+    margin-left: 25px;
     margin-top: 0;
     font-weight: lighter;
     margin-bottom: 0%;
@@ -85,7 +85,8 @@ margin: 0;
 .temperatureDisplay{
     display: flex;
     margin-top: 110px;
-    margin-left: 150px;
+    margin-left: 145px;
     gap: 10px;
     font-size:80px;
+    
 }
