@@ -21,7 +21,9 @@
 </div>
 <div class="weatherInfo">
 <div class="dateTime">
-  <span id="day">Wednesday </span>10:30pm</div>
+  <span id="day">Wednesday</span>
+  <span id="time">10:30pm </span> 
+</div> 
 <br>
   <strong> Humidity: </strong> 
   
@@ -40,11 +42,11 @@
 </div> <!-- left side div closer--> 
 <div class="right">
   <div class="searchEngine"> 
-    <input type="text" placeholder="Enter name of the city">
-    <button>Search</button>
+    <input type="text" id="cityName"placeholder="Enter name of the city">
+    <button id="searchButton">Search</button>
   </div> <!-- button closer-->
   <div class="temperatureDisplay">
-  <span class="weatherIcon">☁️</span>
+  <img id="icon" src="" />
   <span class="temperature">72°</span>
 </div> <!-- Weather closer-->
 </div> <!-- right side div closer-->
@@ -54,7 +56,7 @@
   </div>
 </div> <!-- card closer--> 
 
- 
+ <script src="index.js"></script>
 </body>
 
 </html>
